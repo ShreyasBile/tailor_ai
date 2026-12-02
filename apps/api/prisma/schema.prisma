@@ -535,6 +535,9 @@ model Garment {
   /// Product photo: a web path ("/garments/x.jpg", served by the web app),
   /// an https URL, or "storage:<key>" (uploaded, served via the API).
   imageUrl    String?
+  /// The garment's 3D model (a slug under /garments/3d/, from the MakeHuman
+  /// CC0 library). The shop lists only garments that have one.
+  model3d     String?
   isActive    Boolean @default(true)
 
   recommendations Recommendation[]

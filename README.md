@@ -5,10 +5,12 @@ permanent **Digital Body Profile**.
 
 > **Status:** Running end to end on a Windows laptop (no Docker/WSL needed).
 > Four photos → 11 measurements → a realistic, rigged **Anny** 3D body fitted
-> to them → a 34-outfit shop with **Find my size** and **3D try-on** (fit map on
-> your own body, every size) → an **accuracy page** that compares the scan with
-> a tape measure. Optional **Gemini** writes size explanations and reads brand
-> size charts. 70 unit tests, `npm run smoke` 23/23, `npm run test:mvp` 21/21.
+> to them → a shop of **25 real 3D garments** (MakeHuman, CC0) with **Find my
+> size**, a **3D fitting room** (the garment rebuilt on your own body, in every
+> size) and a **photo fitting room** → an **accuracy page** that compares the
+> scan with a tape measure. Optional **Gemini** writes size explanations and
+> reads brand size charts. 102 unit tests, `npm run smoke` 23/23,
+> `npm run test:mvp` 21/21.
 > The Flutter phone app has not yet been run on a device. See [RUNBOOK](RUNBOOK.md).
 
 ---

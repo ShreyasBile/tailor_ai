@@ -50,7 +50,7 @@ export function BodyPreview() {
 
       <div className="absolute bottom-4 left-4 right-4 flex items-center justify-between rounded-xl border border-line bg-white/80 px-4 py-3 text-xs backdrop-blur">
         <span className="text-ink-muted">Recommended</span>
-        <span className="font-semibold">Oxford Shirt · M</span>
+        <span className="font-semibold">Piqué Polo · M</span>
         <span className="rounded-full bg-good/10 px-2 py-0.5 font-semibold text-good">92 fit</span>
       </div>
     </div>

@@ -65,10 +65,10 @@ add-outfit page — is in [docs/08](docs/08-realistic-body-tryon-gemini.md).
 | Monorepo, contracts, licence gate | ✅ gate verified in both directions |
 | API gateway (NestJS) | ✅ **running** on 3002 (Windows native stack) |
 | Orchestrator (job state machine) | ✅ **running**, a four-photo scan completes in ~80 s on CPU |
-| Reconstruction service (Python) | ✅ **running**, 70 unit/integration tests pass |
+| Reconstruction service (Python) | ✅ **running**, 102 unit/integration tests pass |
 | 3D body | ✅ Anny, fitted to all 11 measurements ([08 §1](docs/08-realistic-body-tryon-gemini.md)) |
-| Web app (Next.js 15.5) | ✅ scan, profile, shop (34 outfits), try-on, accuracy, add-outfit — checked in headless Edge |
-| Mobile app (Flutter) | ⚠️ **not yet run on a device**, and not rebuilt since the port change — Flutter isn't installed on this PC |
+| Web app (Next.js 15.5) | ✅ scan, profile, shop (25 real 3D garments), 3D + photo fitting rooms, accuracy, add-outfit — every page checked in the browser |
+| Mobile app (Flutter) | ⚠️ `flutter analyze` clean; not yet run on a device |
 | Full-stack tests | ✅ `npm run smoke` 23/23 · `npm run test:mvp` 21/21 |
 | Docker / WSL infra | ⚠️ unavailable on this machine — **use the Windows quick start above** |
 

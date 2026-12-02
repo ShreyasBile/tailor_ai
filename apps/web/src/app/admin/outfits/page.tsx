@@ -5,7 +5,14 @@ import { useRouter } from 'next/navigation';
 import { AlertTriangle, ImageUp, Plus, Ruler, Sparkles, Trash2 } from 'lucide-react';
 import { api } from '@/lib/api';
 import { fmtPrice } from '@/lib/format';
-import type { AdminStatus, CreateGarmentRequest, GeneratedImage, ReadSizeChartResponse, UserProfile } from '@/lib/types';
+import type {
+  AdminStatus,
+  CreateGarmentRequest,
+  GarmentSummary,
+  GeneratedImage,
+  ReadSizeChartResponse,
+  UserProfile,
+} from '@/lib/types';
 import { RequireUser } from '@/components/guard';
 import { ProductImage } from '@/components/garment-art';
 import { Badge, Button, Card, EmptyState, Field, Segmented, Spinner, cx, inputClass } from '@/components/ui';
@@ -69,6 +76,9 @@ function AddOutfit({ user }: { user: UserProfile }) {
   const fileRef = useRef<HTMLInputElement>(null);
 
   // details
+  // Every outfit is one of the shop's 3D garments, in this brand's cut, sizes and colour.
+  const [models, setModels] = useState<GarmentSummary[]>([]);
+  const [model3d, setModel3d] = useState('');
   const [brandMode, setBrandMode] = useState<'existing' | 'new'>('existing');
   const [brandSlug, setBrandSlug] = useState('');
   const [brandName, setBrandName] = useState('');
@@ -123,7 +133,19 @@ function AddOutfit({ user }: { user: UserProfile }) {
         if (b[0]) setBrandSlug(b[0].slug);
       })
       .catch(() => {});
+    api<GarmentSummary[]>('/garments', { auth: false })
+      .then((gs) => setModels(gs.filter((g) => g.model3d === g.slug)))
+      .catch(() => {});
   }, []);
+
+  function chooseModel(slug: string) {
+    setModel3d(slug);
+    const m = models.find((g) => g.slug === slug);
+    if (!m) return;
+    setCategory(m.category);
+    setSubcategory(m.subcategory);
+    setGender(m.gender as CreateGarmentRequest['gender']);
+  }
 
   async function readChart(file: File) {
     setReading(true);
@@ -188,7 +210,12 @@ function AddOutfit({ user }: { user: UserProfile }) {
       setError('Add at least one size with a min and max measurement.');
       return;
     }
+    if (!model3d) {
+      setError('Choose the 3D garment this outfit is made from.');
+      return;
+    }
     const body: CreateGarmentRequest = {
+      model3d,
       brand: brandMode === 'existing' ? { slug: brandSlug } : { name: brandName.trim(), accentHex: colorHex },
       name: name.trim(),
       category,
@@ -403,6 +430,16 @@ function AddOutfit({ user }: { user: UserProfile }) {
                   )}
                 </div>
               </div>
+              <Field label="3D garment">
+                <select className={inputClass} value={model3d} onChange={(e) => chooseModel(e.target.value)} aria-label="3D garment">
+                  <option value="">Choose the 3D model…</option>
+                  {models.map((m) => (
+                    <option key={m.slug} value={m.slug}>
+                      {m.name} ({m.subcategory})
+                    </option>
+                  ))}
+                </select>
+              </Field>
               <Field label="Name">
                 <input className={inputClass} value={name} onChange={(e) => setName(e.target.value)} placeholder="e.g. Linen Mandarin Shirt" />
               </Field>

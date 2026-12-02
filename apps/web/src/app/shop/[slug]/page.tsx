@@ -172,6 +172,7 @@ export default function ProductPage({ params }: { params: Promise<{ slug: string
           {view === '3d' && user ? (
             <Fitting3D
               slug={g.slug}
+              model3d={g.model3d}
               garmentName={g.name}
               subcategory={g.subcategory}
               category={g.category}

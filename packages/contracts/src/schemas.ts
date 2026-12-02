@@ -530,6 +530,8 @@ export const GarmentSummary = z.object({
   colorHex: z.string(),
   /** Product photo URL (web path or absolute), or null for the drawn illustration. */
   imageUrl: z.string().nullable(),
+  /** The garment's 3D model (slug under /garments/3d/), for the 3D fitting room. */
+  model3d: z.string().nullable(),
 });
 export type GarmentSummary = z.infer<typeof GarmentSummary>;
 
@@ -658,6 +660,8 @@ export const CreateGarmentRequest = z.object({
   currency: z.string().length(3).default('USD'),
   colorName: z.string().min(2).max(40),
   colorHex: z.string().regex(/^#[0-9a-fA-F]{6}$/),
+  /** The 3D model it is made from: one of the shop's 3D garments (by slug). */
+  model3d: z.string().min(1),
   /** Optional product photo: an https URL you may use, or a generated image (base64 JPEG). */
   imageUrl: z.string().url().startsWith('https://').optional(),
   imageBase64: z.string().max(3_000_000).optional(),

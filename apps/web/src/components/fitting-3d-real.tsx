@@ -52,11 +52,11 @@ function useTexture(url: string | null) {
   return tex;
 }
 
-function clothMaterial(g: MhGarment, map: THREE.Texture | null, fitMap: boolean, faded = false) {
+function clothMaterial(g: MhGarment, map: THREE.Texture | null, fitMap: boolean, faded = false, tint: string | null = null) {
   if (fitMap && !faded)
     return new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.85, side: THREE.DoubleSide });
   return new THREE.MeshPhysicalMaterial({
-    color: map ? '#ffffff' : g.color,
+    color: tint ?? (map ? '#ffffff' : g.color),
     map,
     alphaTest: g.alpha ? 0.45 : 0,
     roughness: 0.85,
@@ -80,6 +80,8 @@ export interface RealSceneProps {
   body: THREE.BufferGeometry; // Anny vertex order, avatar frame
   model: BodyModel;
   garment: MhGarment;
+  /** An outfit made from another product's model, in its own colour. */
+  tint?: string | null;
   kind: Kind;
   fitIntent: string;
   landmarks: Landmarks;
@@ -220,7 +222,7 @@ export function RealScene(p: RealSceneProps) {
 
   const map = useTexture(garment.texture ? `/garments/3d/${garment.texture}` : null);
   const compMap = useTexture(companion?.texture ? `/garments/3d/${companion.texture}` : null);
-  const mat = useMemo(() => clothMaterial(garment, map, p.fitMap), [garment, map, p.fitMap]);
+  const mat = useMemo(() => clothMaterial(garment, map, p.fitMap, false, p.tint ?? null), [garment, map, p.fitMap, p.tint]);
   const compMat = useMemo(
     () => (companion ? clothMaterial(companion, compMap, p.fitMap, p.fitMap) : null),
     [companion, compMap, p.fitMap],

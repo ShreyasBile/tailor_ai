@@ -198,12 +198,13 @@ interface SceneProps {
 type RootProps = Omit<SceneProps, 'body' | 'model'> & {
   url: string;
   mh: MhGarment | null;
+  tint: string | null;
   recDims: FitDimension[];
 };
 
 /** The body once, then the real 3D garment if this product has one, else
  * the garment built from the product photo. */
-function SceneRoot({ url, mh, recDims, ...p }: RootProps) {
+function SceneRoot({ url, mh, tint, recDims, ...p }: RootProps) {
   const body = useBody(url);
   const model: BodyModel = useMemo(() => analyseBody(body, p.landmarks), [body, p.landmarks]);
   if (mh && body.getAttribute('position').count === 13718) {
@@ -212,6 +213,7 @@ function SceneRoot({ url, mh, recDims, ...p }: RootProps) {
         body={body}
         model={model}
         garment={mh}
+        tint={tint}
         kind={p.kind}
         fitIntent={p.fitIntent}
         landmarks={p.landmarks}
@@ -412,6 +414,7 @@ function summaryTone(s: string): 'bad' | 'warn' | 'good' | 'accent' {
  */
 export function Fitting3D({
   slug,
+  model3d,
   garmentName,
   subcategory,
   category,
@@ -424,6 +427,8 @@ export function Fitting3D({
   busy,
 }: {
   slug: string;
+  /** The 3D model this product is (its own slug, or a catalogue model it is made from). */
+  model3d?: string | null;
   garmentName: string;
   subcategory: string;
   category: string;
@@ -451,11 +456,11 @@ export function Fitting3D({
   useEffect(() => {
     let live = true;
     setMh(undefined);
-    loadMhGarment(slug).then((g) => live && setMh(g));
+    loadMhGarment(model3d ?? slug).then((g) => live && setMh(g));
     return () => {
       live = false;
     };
-  }, [slug]);
+  }, [slug, model3d]);
 
   useEffect(() => {
     api<AvatarRender>('/me/avatar')
@@ -558,6 +563,7 @@ export function Fitting3D({
               <SceneRoot
                 url={avatar.assets.glb.url}
                 mh={mh}
+                tint={model3d && model3d !== slug ? colorHex : null}
                 recDims={dimsFor(rec, rec.recommendedSize)}
                 heightM={heightM}
                 landmarks={landmarks}

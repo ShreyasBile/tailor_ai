@@ -357,6 +357,7 @@ async function main() {
       colorHex,
       description,
       imageUrl: photoFor(slug),
+      model3d: slug,
       isActive: true,
     };
     await prisma.garment.upsert({ where: { slug }, update: data, create: { slug, ...data } });

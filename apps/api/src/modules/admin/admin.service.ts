@@ -108,6 +108,14 @@ export class AdminService {
       throw new AppError('VALIDATION_FAILED', undefined, 'Each size label must be different.');
     }
 
+    // Every outfit is one of the shop's 3D garments, in this brand's cut,
+    // sizes, colour and price.
+    const model = await this.prisma.garment.findFirst({
+      where: { slug: req.model3d, model3d: req.model3d, isActive: true },
+      select: { slug: true },
+    });
+    if (!model) throw new AppError('VALIDATION_FAILED', { model3d: req.model3d }, 'Choose one of the 3D garments.');
+
     return this.prisma.$transaction(async (tx) => {
       const brand =
         'slug' in req.brand
@@ -131,7 +139,7 @@ export class AdminService {
 
       // A generated photo goes to the private bucket (served via the API);
       // a pasted https link is stored as given.
-      let imageUrl: string | null = req.imageUrl ?? null;
+      let imageUrl: string | null = req.imageUrl ?? `/garments/${model.slug}.jpg`;
       if (req.imageBase64) {
         const bytes = Buffer.from(req.imageBase64, 'base64');
         const isJpeg = bytes[0] === 0xff && bytes[1] === 0xd8;
@@ -175,6 +183,7 @@ export class AdminService {
           colorName: req.colorName.trim(),
           colorHex: req.colorHex,
           imageUrl,
+          model3d: model.slug,
           isActive: true,
         },
       });

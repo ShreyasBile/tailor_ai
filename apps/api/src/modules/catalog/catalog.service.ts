@@ -340,6 +340,8 @@ export class CatalogService {
     const rows = await this.prisma.garment.findMany({
       where: {
         isActive: true,
+        // The shop carries only garments with a 3D model.
+        model3d: { not: null },
         ...(filter.category ? { category: filter.category } : {}),
         // "unisex" items show under either gender filter.
         ...(filter.gender ? { gender: { in: [filter.gender, 'unisex'] } } : {}),
@@ -509,6 +511,7 @@ export class CatalogService {
         : g.imageUrl.startsWith(STORAGE_PREFIX)
           ? `${loadEnv().API_PUBLIC_URL.replace(/\/$/, '')}/v1/garments/${g.slug}/image`
           : g.imageUrl,
+      model3d: g.model3d,
     };
   }
 
