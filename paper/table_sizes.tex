@@ -1,0 +1,21 @@
+\begin{table}[t]
+\caption{Agreement between the size recommended from the scan and from the tape measurements
+(\NdecisionsPose{} garment--subject decisions). Each variant is compared with itself on tape
+measurements; $p$ is an exact McNemar test against the full engine (exact agreement, with joints).}
+\label{tab:sizes}
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+ & Silh. & \multicolumn{2}{c}{Silh.\ + joints} & \\
+\cmidrule(lr){2-2}\cmidrule(lr){3-4}
+Variant & Exact\,\% & Exact\,\% & $\pm$1\,\% & $p$ \\
+\midrule
+Full engine & 47.9 & 59.8 & 90.1 & -- \\
+No confidence weighting & 48.1 & 59.4 & 90.4 & \McnemarPNoConf \\
+No blocking rule & 47.0 & 58.9 & 89.4 & \McnemarPNoBlock \\
+One-dimension lookup & 51.8 & 58.8 & 89.8 & \McnemarPOneDim \\
+\bottomrule
+\end{tabular}
+\end{table}

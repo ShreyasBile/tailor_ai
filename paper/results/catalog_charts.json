@@ -1,0 +1,2568 @@
+[
+ {
+  "slug": "northline-crew-tee",
+  "category": "TOPS",
+  "subcategory": "T-shirts",
+  "gender": "men",
+  "fitIntent": "REGULAR",
+  "stretch": "LOW",
+  "chart": [
+   {
+    "label": "XS",
+    "measurements": {
+     "chest": [
+      82,
+      88
+     ],
+     "waist": [
+      68,
+      74
+     ],
+     "shoulder_width": [
+      36,
+      38
+     ],
+     "neck": [
+      35,
+      37
+     ],
+     "arm_length": [
+      55,
+      57
+     ]
+    }
+   },
+   {
+    "label": "S",
+    "measurements": {
+     "chest": [
+      88,
+      94
+     ],
+     "waist": [
+      74,
+      80
+     ],
+     "shoulder_width": [
+      38,
+      40
+     ],
+     "neck": [
+      37,
+      39
+     ],
+     "arm_length": [
+      57,
+      59
+     ]
+    }
+   },
+   {
+    "label": "M",
+    "measurements": {
+     "chest": [
+      94,
+      102
+     ],
+     "waist": [
+      80,
+      88
+     ],
+     "shoulder_width": [
+      40,
+      42
+     ],
+     "neck": [
+      39,
+      41
+     ],
+     "arm_length": [
+      59,
+      61
+     ]
+    }
+   },
+   {
+    "label": "L",
+    "measurements": {
+     "chest": [
+      102,
+      110
+     ],
+     "waist": [
+      88,
+      96
+     ],
+     "shoulder_width": [
+      42,
+      44
+     ],
+     "neck": [
+      41,
+      43
+     ],
+     "arm_length": [
+      61,
+      63
+     ]
+    }
+   },
+   {
+    "label": "XL",
+    "measurements": {
+     "chest": [
+      110,
+      118
+     ],
+     "waist": [
+      96,
+      104
+     ],
+     "shoulder_width": [
+      44,
+      46
+     ],
+     "neck": [
+      43,
+      45
+     ],
+     "arm_length": [
+      62,
+      64
+     ]
+    }
+   },
+   {
+    "label": "XXL",
+    "measurements": {
+     "chest": [
+      118,
+      128
+     ],
+     "waist": [
+      104,
+      114
+     ],
+     "shoulder_width": [
+      46,
+      48
+     ],
+     "neck": [
+      45,
+      47
+     ],
+     "arm_length": [
+      63,
+      65
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "slug": "northline-pique-polo",
+  "category": "TOPS",
+  "subcategory": "Polos",
+  "gender": "men",
+  "fitIntent": "REGULAR",
+  "stretch": "LOW",
+  "chart": [
+   {
+    "label": "XS",
+    "measurements": {
+     "chest": [
+      82,
+      88
+     ],
+     "waist": [
+      68,
+      74
+     ],
+     "shoulder_width": [
+      36,
+      38
+     ],
+     "neck": [
+      35,
+      37
+     ],
+     "arm_length": [
+      55,
+      57
+     ]
+    }
+   },
+   {
+    "label": "S",
+    "measurements": {
+     "chest": [
+      88,
+      94
+     ],
+     "waist": [
+      74,
+      80
+     ],
+     "shoulder_width": [
+      38,
+      40
+     ],
+     "neck": [
+      37,
+      39
+     ],
+     "arm_length": [
+      57,
+      59
+     ]
+    }
+   },
+   {
+    "label": "M",
+    "measurements": {
+     "chest": [
+      94,
+      102
+     ],
+     "waist": [
+      80,
+      88
+     ],
+     "shoulder_width": [
+      40,
+      42
+     ],
+     "neck": [
+      39,
+      41
+     ],
+     "arm_length": [
+      59,
+      61
+     ]
+    }
+   },
+   {
+    "label": "L",
+    "measurements": {
+     "chest": [
+      102,
+      110
+     ],
+     "waist": [
+      88,
+      96
+     ],
+     "shoulder_width": [
+      42,
+      44
+     ],
+     "neck": [
+      41,
+      43
+     ],
+     "arm_length": [
+      61,
+      63
+     ]
+    }
+   },
+   {
+    "label": "XL",
+    "measurements": {
+     "chest": [
+      110,
+      118
+     ],
+     "waist": [
+      96,
+      104
+     ],
+     "shoulder_width": [
+      44,
+      46
+     ],
+     "neck": [
+      43,
+      45
+     ],
+     "arm_length": [
+      62,
+      64
+     ]
+    }
+   },
+   {
+    "label": "XXL",
+    "measurements": {
+     "chest": [
+      118,
+      128
+     ],
+     "waist": [
+      104,
+      114
+     ],
+     "shoulder_width": [
+      46,
+      48
+     ],
+     "neck": [
+      45,
+      47
+     ],
+     "arm_length": [
+      63,
+      65
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "slug": "kinfolk-fisherman-sweater",
+  "category": "TOPS",
+  "subcategory": "Knitwear",
+  "gender": "unisex",
+  "fitIntent": "RELAXED",
+  "stretch": "MEDIUM",
+  "chart": [
+   {
+    "label": "XS",
+    "measurements": {
+     "chest": [
+      80,
+      88
+     ],
+     "waist": [
+      66,
+      76
+     ],
+     "shoulder_width": [
+      36,
+      39
+     ]
+    }
+   },
+   {
+    "label": "S",
+    "measurements": {
+     "chest": [
+      88,
+      96
+     ],
+     "waist": [
+      76,
+      84
+     ],
+     "shoulder_width": [
+      39,
+      41.5
+     ]
+    }
+   },
+   {
+    "label": "M",
+    "measurements": {
+     "chest": [
+      96,
+      106
+     ],
+     "waist": [
+      84,
+      94
+     ],
+     "shoulder_width": [
+      41.5,
+      44
+     ]
+    }
+   },
+   {
+    "label": "L",
+    "measurements": {
+     "chest": [
+      106,
+      116
+     ],
+     "waist": [
+      94,
+      104
+     ],
+     "shoulder_width": [
+      44,
+      46.5
+     ]
+    }
+   },
+   {
+    "label": "XL",
+    "measurements": {
+     "chest": [
+      116,
+      126
+     ],
+     "waist": [
+      104,
+      114
+     ],
+     "shoulder_width": [
+      46.5,
+      49
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "slug": "denim-theory-cargo-pant",
+  "category": "BOTTOMS",
+  "subcategory": "Trousers",
+  "gender": "men",
+  "fitIntent": "RELAXED",
+  "stretch": "LOW",
+  "chart": [
+   {
+    "label": "28",
+    "measurements": {
+     "waist": [
+      70,
+      74
+     ],
+     "hip": [
+      88,
+      92
+     ],
+     "inseam": [
+      76,
+      82
+     ],
+     "thigh": [
+      52,
+      55
+     ]
+    }
+   },
+   {
+    "label": "30",
+    "measurements": {
+     "waist": [
+      74,
+      79
+     ],
+     "hip": [
+      92,
+      97
+     ],
+     "inseam": [
+      77,
+      83
+     ],
+     "thigh": [
+      54,
+      57
+     ]
+    }
+   },
+   {
+    "label": "32",
+    "measurements": {
+     "waist": [
+      79,
+      84
+     ],
+     "hip": [
+      97,
+      102
+     ],
+     "inseam": [
+      78,
+      84
+     ],
+     "thigh": [
+      56,
+      59
+     ]
+    }
+   },
+   {
+    "label": "34",
+    "measurements": {
+     "waist": [
+      84,
+      89
+     ],
+     "hip": [
+      102,
+      107
+     ],
+     "inseam": [
+      79,
+      85
+     ],
+     "thigh": [
+      58,
+      61
+     ]
+    }
+   },
+   {
+    "label": "36",
+    "measurements": {
+     "waist": [
+      89,
+      95
+     ],
+     "hip": [
+      107,
+      112
+     ],
+     "inseam": [
+      79,
+      85
+     ],
+     "thigh": [
+      60,
+      64
+     ]
+    }
+   },
+   {
+    "label": "38",
+    "measurements": {
+     "waist": [
+      95,
+      101
+     ],
+     "hip": [
+      112,
+      118
+     ],
+     "inseam": [
+      79,
+      85
+     ],
+     "thigh": [
+      63,
+      67
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "slug": "kinfolk-wool-trouser",
+  "category": "BOTTOMS",
+  "subcategory": "Trousers",
+  "gender": "unisex",
+  "fitIntent": "REGULAR",
+  "stretch": "NONE",
+  "chart": [
+   {
+    "label": "S",
+    "measurements": {
+     "waist": [
+      68,
+      78
+     ],
+     "hip": [
+      88,
+      98
+     ],
+     "inseam": [
+      74,
+      80
+     ]
+    }
+   },
+   {
+    "label": "M",
+    "measurements": {
+     "waist": [
+      78,
+      88
+     ],
+     "hip": [
+      98,
+      106
+     ],
+     "inseam": [
+      76,
+      82
+     ]
+    }
+   },
+   {
+    "label": "L",
+    "measurements": {
+     "waist": [
+      88,
+      98
+     ],
+     "hip": [
+      106,
+      114
+     ],
+     "inseam": [
+      77,
+      83
+     ]
+    }
+   },
+   {
+    "label": "XL",
+    "measurements": {
+     "waist": [
+      98,
+      110
+     ],
+     "hip": [
+      114,
+      124
+     ],
+     "inseam": [
+      77,
+      83
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "slug": "denim-theory-denim-short",
+  "category": "BOTTOMS",
+  "subcategory": "Shorts",
+  "gender": "men",
+  "fitIntent": "REGULAR",
+  "stretch": "LOW",
+  "chart": [
+   {
+    "label": "28",
+    "measurements": {
+     "waist": [
+      70,
+      74
+     ],
+     "hip": [
+      88,
+      92
+     ],
+     "thigh": [
+      52,
+      55
+     ]
+    }
+   },
+   {
+    "label": "30",
+    "measurements": {
+     "waist": [
+      74,
+      79
+     ],
+     "hip": [
+      92,
+      97
+     ],
+     "thigh": [
+      54,
+      57
+     ]
+    }
+   },
+   {
+    "label": "32",
+    "measurements": {
+     "waist": [
+      79,
+      84
+     ],
+     "hip": [
+      97,
+      102
+     ],
+     "thigh": [
+      56,
+      59
+     ]
+    }
+   },
+   {
+    "label": "34",
+    "measurements": {
+     "waist": [
+      84,
+      89
+     ],
+     "hip": [
+      102,
+      107
+     ],
+     "thigh": [
+      58,
+      61
+     ]
+    }
+   },
+   {
+    "label": "36",
+    "measurements": {
+     "waist": [
+      89,
+      95
+     ],
+     "hip": [
+      107,
+      112
+     ],
+     "thigh": [
+      60,
+      64
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "slug": "atelier-nove-two-piece-suit",
+  "category": "OUTERWEAR",
+  "subcategory": "Suits",
+  "gender": "men",
+  "fitIntent": "SLIM",
+  "stretch": "LOW",
+  "chart": [
+   {
+    "label": "46",
+    "measurements": {
+     "chest": [
+      88,
+      93
+     ],
+     "waist": [
+      76,
+      81
+     ],
+     "shoulder_width": [
+      39,
+      40.5
+     ],
+     "arm_length": [
+      58,
+      60
+     ]
+    }
+   },
+   {
+    "label": "48",
+    "measurements": {
+     "chest": [
+      93,
+      98
+     ],
+     "waist": [
+      81,
+      86
+     ],
+     "shoulder_width": [
+      40.5,
+      42
+     ],
+     "arm_length": [
+      59,
+      61
+     ]
+    }
+   },
+   {
+    "label": "50",
+    "measurements": {
+     "chest": [
+      98,
+      103
+     ],
+     "waist": [
+      86,
+      91
+     ],
+     "shoulder_width": [
+      42,
+      43.5
+     ],
+     "arm_length": [
+      60,
+      62
+     ]
+    }
+   },
+   {
+    "label": "52",
+    "measurements": {
+     "chest": [
+      103,
+      108
+     ],
+     "waist": [
+      91,
+      97
+     ],
+     "shoulder_width": [
+      43.5,
+      45
+     ],
+     "arm_length": [
+      61,
+      63
+     ]
+    }
+   },
+   {
+    "label": "54",
+    "measurements": {
+     "chest": [
+      108,
+      114
+     ],
+     "waist": [
+      97,
+      103
+     ],
+     "shoulder_width": [
+      45,
+      46.5
+     ],
+     "arm_length": [
+      62,
+      64
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "slug": "atelier-nove-double-breasted-suit",
+  "category": "OUTERWEAR",
+  "subcategory": "Suits",
+  "gender": "men",
+  "fitIntent": "REGULAR",
+  "stretch": "LOW",
+  "chart": [
+   {
+    "label": "46",
+    "measurements": {
+     "chest": [
+      88,
+      93
+     ],
+     "waist": [
+      76,
+      81
+     ],
+     "shoulder_width": [
+      39,
+      40.5
+     ],
+     "arm_length": [
+      58,
+      60
+     ]
+    }
+   },
+   {
+    "label": "48",
+    "measurements": {
+     "chest": [
+      93,
+      98
+     ],
+     "waist": [
+      81,
+      86
+     ],
+     "shoulder_width": [
+      40.5,
+      42
+     ],
+     "arm_length": [
+      59,
+      61
+     ]
+    }
+   },
+   {
+    "label": "50",
+    "measurements": {
+     "chest": [
+      98,
+      103
+     ],
+     "waist": [
+      86,
+      91
+     ],
+     "shoulder_width": [
+      42,
+      43.5
+     ],
+     "arm_length": [
+      60,
+      62
+     ]
+    }
+   },
+   {
+    "label": "52",
+    "measurements": {
+     "chest": [
+      103,
+      108
+     ],
+     "waist": [
+      91,
+      97
+     ],
+     "shoulder_width": [
+      43.5,
+      45
+     ],
+     "arm_length": [
+      61,
+      63
+     ]
+    }
+   },
+   {
+    "label": "54",
+    "measurements": {
+     "chest": [
+      108,
+      114
+     ],
+     "waist": [
+      97,
+      103
+     ],
+     "shoulder_width": [
+      45,
+      46.5
+     ],
+     "arm_length": [
+      62,
+      64
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "slug": "atelier-nove-dinner-suit",
+  "category": "OUTERWEAR",
+  "subcategory": "Suits",
+  "gender": "men",
+  "fitIntent": "SLIM",
+  "stretch": "LOW",
+  "chart": [
+   {
+    "label": "46",
+    "measurements": {
+     "chest": [
+      88,
+      93
+     ],
+     "waist": [
+      76,
+      81
+     ],
+     "shoulder_width": [
+      39,
+      40.5
+     ],
+     "arm_length": [
+      58,
+      60
+     ]
+    }
+   },
+   {
+    "label": "48",
+    "measurements": {
+     "chest": [
+      93,
+      98
+     ],
+     "waist": [
+      81,
+      86
+     ],
+     "shoulder_width": [
+      40.5,
+      42
+     ],
+     "arm_length": [
+      59,
+      61
+     ]
+    }
+   },
+   {
+    "label": "50",
+    "measurements": {
+     "chest": [
+      98,
+      103
+     ],
+     "waist": [
+      86,
+      91
+     ],
+     "shoulder_width": [
+      42,
+      43.5
+     ],
+     "arm_length": [
+      60,
+      62
+     ]
+    }
+   },
+   {
+    "label": "52",
+    "measurements": {
+     "chest": [
+      103,
+      108
+     ],
+     "waist": [
+      91,
+      97
+     ],
+     "shoulder_width": [
+      43.5,
+      45
+     ],
+     "arm_length": [
+      61,
+      63
+     ]
+    }
+   },
+   {
+    "label": "54",
+    "measurements": {
+     "chest": [
+      108,
+      114
+     ],
+     "waist": [
+      97,
+      103
+     ],
+     "shoulder_width": [
+      45,
+      46.5
+     ],
+     "arm_length": [
+      62,
+      64
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "slug": "northline-everyday-tee",
+  "category": "TOPS",
+  "subcategory": "T-shirts",
+  "gender": "women",
+  "fitIntent": "REGULAR",
+  "stretch": "MEDIUM",
+  "chart": [
+   {
+    "label": "XS",
+    "measurements": {
+     "chest": [
+      78,
+      82
+     ],
+     "waist": [
+      60,
+      64
+     ],
+     "shoulder_width": [
+      33,
+      34.5
+     ]
+    }
+   },
+   {
+    "label": "S",
+    "measurements": {
+     "chest": [
+      82,
+      87
+     ],
+     "waist": [
+      64,
+      69
+     ],
+     "shoulder_width": [
+      34.5,
+      36
+     ]
+    }
+   },
+   {
+    "label": "M",
+    "measurements": {
+     "chest": [
+      87,
+      93
+     ],
+     "waist": [
+      69,
+      75
+     ],
+     "shoulder_width": [
+      36,
+      37.5
+     ]
+    }
+   },
+   {
+    "label": "L",
+    "measurements": {
+     "chest": [
+      93,
+      100
+     ],
+     "waist": [
+      75,
+      82
+     ],
+     "shoulder_width": [
+      37.5,
+      39
+     ]
+    }
+   },
+   {
+    "label": "XL",
+    "measurements": {
+     "chest": [
+      100,
+      108
+     ],
+     "waist": [
+      82,
+      90
+     ],
+     "shoulder_width": [
+      39,
+      41
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "slug": "northline-tucked-tee",
+  "category": "TOPS",
+  "subcategory": "T-shirts",
+  "gender": "women",
+  "fitIntent": "SLIM",
+  "stretch": "HIGH",
+  "chart": [
+   {
+    "label": "XS",
+    "measurements": {
+     "chest": [
+      78,
+      82
+     ],
+     "waist": [
+      60,
+      64
+     ],
+     "shoulder_width": [
+      33,
+      34.5
+     ]
+    }
+   },
+   {
+    "label": "S",
+    "measurements": {
+     "chest": [
+      82,
+      87
+     ],
+     "waist": [
+      64,
+      69
+     ],
+     "shoulder_width": [
+      34.5,
+      36
+     ]
+    }
+   },
+   {
+    "label": "M",
+    "measurements": {
+     "chest": [
+      87,
+      93
+     ],
+     "waist": [
+      69,
+      75
+     ],
+     "shoulder_width": [
+      36,
+      37.5
+     ]
+    }
+   },
+   {
+    "label": "L",
+    "measurements": {
+     "chest": [
+      93,
+      100
+     ],
+     "waist": [
+      75,
+      82
+     ],
+     "shoulder_width": [
+      37.5,
+      39
+     ]
+    }
+   },
+   {
+    "label": "XL",
+    "measurements": {
+     "chest": [
+      100,
+      108
+     ],
+     "waist": [
+      82,
+      90
+     ],
+     "shoulder_width": [
+      39,
+      41
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "slug": "northline-silk-camisole",
+  "category": "TOPS",
+  "subcategory": "Tops",
+  "gender": "women",
+  "fitIntent": "REGULAR",
+  "stretch": "NONE",
+  "chart": [
+   {
+    "label": "XS",
+    "measurements": {
+     "chest": [
+      78,
+      82
+     ],
+     "waist": [
+      60,
+      64
+     ],
+     "shoulder_width": [
+      33,
+      34.5
+     ]
+    }
+   },
+   {
+    "label": "S",
+    "measurements": {
+     "chest": [
+      82,
+      87
+     ],
+     "waist": [
+      64,
+      69
+     ],
+     "shoulder_width": [
+      34.5,
+      36
+     ]
+    }
+   },
+   {
+    "label": "M",
+    "measurements": {
+     "chest": [
+      87,
+      93
+     ],
+     "waist": [
+      69,
+      75
+     ],
+     "shoulder_width": [
+      36,
+      37.5
+     ]
+    }
+   },
+   {
+    "label": "L",
+    "measurements": {
+     "chest": [
+      93,
+      100
+     ],
+     "waist": [
+      75,
+      82
+     ],
+     "shoulder_width": [
+      37.5,
+      39
+     ]
+    }
+   },
+   {
+    "label": "XL",
+    "measurements": {
+     "chest": [
+      100,
+      108
+     ],
+     "waist": [
+      82,
+      90
+     ],
+     "shoulder_width": [
+      39,
+      41
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "slug": "northline-keyhole-tank",
+  "category": "TOPS",
+  "subcategory": "Tops",
+  "gender": "women",
+  "fitIntent": "SLIM",
+  "stretch": "HIGH",
+  "chart": [
+   {
+    "label": "XS",
+    "measurements": {
+     "chest": [
+      78,
+      82
+     ],
+     "waist": [
+      60,
+      64
+     ],
+     "shoulder_width": [
+      33,
+      34.5
+     ]
+    }
+   },
+   {
+    "label": "S",
+    "measurements": {
+     "chest": [
+      82,
+      87
+     ],
+     "waist": [
+      64,
+      69
+     ],
+     "shoulder_width": [
+      34.5,
+      36
+     ]
+    }
+   },
+   {
+    "label": "M",
+    "measurements": {
+     "chest": [
+      87,
+      93
+     ],
+     "waist": [
+      69,
+      75
+     ],
+     "shoulder_width": [
+      36,
+      37.5
+     ]
+    }
+   },
+   {
+    "label": "L",
+    "measurements": {
+     "chest": [
+      93,
+      100
+     ],
+     "waist": [
+      75,
+      82
+     ],
+     "shoulder_width": [
+      37.5,
+      39
+     ]
+    }
+   },
+   {
+    "label": "XL",
+    "measurements": {
+     "chest": [
+      100,
+      108
+     ],
+     "waist": [
+      82,
+      90
+     ],
+     "shoulder_width": [
+      39,
+      41
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "slug": "northline-turtleneck-halter",
+  "category": "TOPS",
+  "subcategory": "Tops",
+  "gender": "women",
+  "fitIntent": "SLIM",
+  "stretch": "HIGH",
+  "chart": [
+   {
+    "label": "XS",
+    "measurements": {
+     "chest": [
+      78,
+      82
+     ],
+     "waist": [
+      60,
+      64
+     ],
+     "shoulder_width": [
+      33,
+      34.5
+     ]
+    }
+   },
+   {
+    "label": "S",
+    "measurements": {
+     "chest": [
+      82,
+      87
+     ],
+     "waist": [
+      64,
+      69
+     ],
+     "shoulder_width": [
+      34.5,
+      36
+     ]
+    }
+   },
+   {
+    "label": "M",
+    "measurements": {
+     "chest": [
+      87,
+      93
+     ],
+     "waist": [
+      69,
+      75
+     ],
+     "shoulder_width": [
+      36,
+      37.5
+     ]
+    }
+   },
+   {
+    "label": "L",
+    "measurements": {
+     "chest": [
+      93,
+      100
+     ],
+     "waist": [
+      75,
+      82
+     ],
+     "shoulder_width": [
+      37.5,
+      39
+     ]
+    }
+   },
+   {
+    "label": "XL",
+    "measurements": {
+     "chest": [
+      100,
+      108
+     ],
+     "waist": [
+      82,
+      90
+     ],
+     "shoulder_width": [
+      39,
+      41
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "slug": "kinfolk-harem-pant",
+  "category": "BOTTOMS",
+  "subcategory": "Trousers",
+  "gender": "women",
+  "fitIntent": "RELAXED",
+  "stretch": "MEDIUM",
+  "chart": [
+   {
+    "label": "S",
+    "measurements": {
+     "waist": [
+      68,
+      78
+     ],
+     "hip": [
+      88,
+      98
+     ],
+     "inseam": [
+      74,
+      80
+     ]
+    }
+   },
+   {
+    "label": "M",
+    "measurements": {
+     "waist": [
+      78,
+      88
+     ],
+     "hip": [
+      98,
+      106
+     ],
+     "inseam": [
+      76,
+      82
+     ]
+    }
+   },
+   {
+    "label": "L",
+    "measurements": {
+     "waist": [
+      88,
+      98
+     ],
+     "hip": [
+      106,
+      114
+     ],
+     "inseam": [
+      77,
+      83
+     ]
+    }
+   },
+   {
+    "label": "XL",
+    "measurements": {
+     "waist": [
+      98,
+      110
+     ],
+     "hip": [
+      114,
+      124
+     ],
+     "inseam": [
+      77,
+      83
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "slug": "northline-long-full-skirt",
+  "category": "BOTTOMS",
+  "subcategory": "Skirts",
+  "gender": "women",
+  "fitIntent": "RELAXED",
+  "stretch": "NONE",
+  "chart": [
+   {
+    "label": "XS",
+    "measurements": {
+     "waist": [
+      60,
+      64
+     ],
+     "hip": [
+      85,
+      89
+     ]
+    }
+   },
+   {
+    "label": "S",
+    "measurements": {
+     "waist": [
+      64,
+      69
+     ],
+     "hip": [
+      89,
+      94
+     ]
+    }
+   },
+   {
+    "label": "M",
+    "measurements": {
+     "waist": [
+      69,
+      75
+     ],
+     "hip": [
+      94,
+      100
+     ]
+    }
+   },
+   {
+    "label": "L",
+    "measurements": {
+     "waist": [
+      75,
+      82
+     ],
+     "hip": [
+      100,
+      107
+     ]
+    }
+   },
+   {
+    "label": "XL",
+    "measurements": {
+     "waist": [
+      82,
+      90
+     ],
+     "hip": [
+      107,
+      115
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "slug": "northline-tiered-midi-skirt",
+  "category": "BOTTOMS",
+  "subcategory": "Skirts",
+  "gender": "women",
+  "fitIntent": "RELAXED",
+  "stretch": "NONE",
+  "chart": [
+   {
+    "label": "XS",
+    "measurements": {
+     "waist": [
+      60,
+      64
+     ],
+     "hip": [
+      85,
+      89
+     ]
+    }
+   },
+   {
+    "label": "S",
+    "measurements": {
+     "waist": [
+      64,
+      69
+     ],
+     "hip": [
+      89,
+      94
+     ]
+    }
+   },
+   {
+    "label": "M",
+    "measurements": {
+     "waist": [
+      69,
+      75
+     ],
+     "hip": [
+      94,
+      100
+     ]
+    }
+   },
+   {
+    "label": "L",
+    "measurements": {
+     "waist": [
+      75,
+      82
+     ],
+     "hip": [
+      100,
+      107
+     ]
+    }
+   },
+   {
+    "label": "XL",
+    "measurements": {
+     "waist": [
+      82,
+      90
+     ],
+     "hip": [
+      107,
+      115
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "slug": "northline-tiered-mini-skirt",
+  "category": "BOTTOMS",
+  "subcategory": "Skirts",
+  "gender": "women",
+  "fitIntent": "REGULAR",
+  "stretch": "NONE",
+  "chart": [
+   {
+    "label": "XS",
+    "measurements": {
+     "waist": [
+      60,
+      64
+     ],
+     "hip": [
+      85,
+      89
+     ]
+    }
+   },
+   {
+    "label": "S",
+    "measurements": {
+     "waist": [
+      64,
+      69
+     ],
+     "hip": [
+      89,
+      94
+     ]
+    }
+   },
+   {
+    "label": "M",
+    "measurements": {
+     "waist": [
+      69,
+      75
+     ],
+     "hip": [
+      94,
+      100
+     ]
+    }
+   },
+   {
+    "label": "L",
+    "measurements": {
+     "waist": [
+      75,
+      82
+     ],
+     "hip": [
+      100,
+      107
+     ]
+    }
+   },
+   {
+    "label": "XL",
+    "measurements": {
+     "waist": [
+      82,
+      90
+     ],
+     "hip": [
+      107,
+      115
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "slug": "atelier-nove-shift-dress",
+  "category": "DRESSES",
+  "subcategory": "Dresses",
+  "gender": "women",
+  "fitIntent": "REGULAR",
+  "stretch": "LOW",
+  "chart": [
+   {
+    "label": "34",
+    "measurements": {
+     "chest": [
+      78,
+      82
+     ],
+     "waist": [
+      60,
+      64
+     ],
+     "hip": [
+      86,
+      90
+     ]
+    }
+   },
+   {
+    "label": "36",
+    "measurements": {
+     "chest": [
+      82,
+      86
+     ],
+     "waist": [
+      64,
+      68
+     ],
+     "hip": [
+      90,
+      94
+     ]
+    }
+   },
+   {
+    "label": "38",
+    "measurements": {
+     "chest": [
+      86,
+      90
+     ],
+     "waist": [
+      68,
+      72
+     ],
+     "hip": [
+      94,
+      98
+     ]
+    }
+   },
+   {
+    "label": "40",
+    "measurements": {
+     "chest": [
+      90,
+      95
+     ],
+     "waist": [
+      72,
+      77
+     ],
+     "hip": [
+      98,
+      103
+     ]
+    }
+   },
+   {
+    "label": "42",
+    "measurements": {
+     "chest": [
+      95,
+      100
+     ],
+     "waist": [
+      77,
+      82
+     ],
+     "hip": [
+      103,
+      108
+     ]
+    }
+   },
+   {
+    "label": "44",
+    "measurements": {
+     "chest": [
+      100,
+      106
+     ],
+     "waist": [
+      82,
+      88
+     ],
+     "hip": [
+      108,
+      114
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "slug": "atelier-nove-halter-dress",
+  "category": "DRESSES",
+  "subcategory": "Dresses",
+  "gender": "women",
+  "fitIntent": "REGULAR",
+  "stretch": "LOW",
+  "chart": [
+   {
+    "label": "34",
+    "measurements": {
+     "chest": [
+      78,
+      82
+     ],
+     "waist": [
+      60,
+      64
+     ],
+     "hip": [
+      86,
+      90
+     ]
+    }
+   },
+   {
+    "label": "36",
+    "measurements": {
+     "chest": [
+      82,
+      86
+     ],
+     "waist": [
+      64,
+      68
+     ],
+     "hip": [
+      90,
+      94
+     ]
+    }
+   },
+   {
+    "label": "38",
+    "measurements": {
+     "chest": [
+      86,
+      90
+     ],
+     "waist": [
+      68,
+      72
+     ],
+     "hip": [
+      94,
+      98
+     ]
+    }
+   },
+   {
+    "label": "40",
+    "measurements": {
+     "chest": [
+      90,
+      95
+     ],
+     "waist": [
+      72,
+      77
+     ],
+     "hip": [
+      98,
+      103
+     ]
+    }
+   },
+   {
+    "label": "42",
+    "measurements": {
+     "chest": [
+      95,
+      100
+     ],
+     "waist": [
+      77,
+      82
+     ],
+     "hip": [
+      103,
+      108
+     ]
+    }
+   },
+   {
+    "label": "44",
+    "measurements": {
+     "chest": [
+      100,
+      106
+     ],
+     "waist": [
+      82,
+      88
+     ],
+     "hip": [
+      108,
+      114
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "slug": "atelier-nove-halter-midi",
+  "category": "DRESSES",
+  "subcategory": "Dresses",
+  "gender": "women",
+  "fitIntent": "REGULAR",
+  "stretch": "LOW",
+  "chart": [
+   {
+    "label": "34",
+    "measurements": {
+     "chest": [
+      78,
+      82
+     ],
+     "waist": [
+      60,
+      64
+     ],
+     "hip": [
+      86,
+      90
+     ]
+    }
+   },
+   {
+    "label": "36",
+    "measurements": {
+     "chest": [
+      82,
+      86
+     ],
+     "waist": [
+      64,
+      68
+     ],
+     "hip": [
+      90,
+      94
+     ]
+    }
+   },
+   {
+    "label": "38",
+    "measurements": {
+     "chest": [
+      86,
+      90
+     ],
+     "waist": [
+      68,
+      72
+     ],
+     "hip": [
+      94,
+      98
+     ]
+    }
+   },
+   {
+    "label": "40",
+    "measurements": {
+     "chest": [
+      90,
+      95
+     ],
+     "waist": [
+      72,
+      77
+     ],
+     "hip": [
+      98,
+      103
+     ]
+    }
+   },
+   {
+    "label": "42",
+    "measurements": {
+     "chest": [
+      95,
+      100
+     ],
+     "waist": [
+      77,
+      82
+     ],
+     "hip": [
+      103,
+      108
+     ]
+    }
+   },
+   {
+    "label": "44",
+    "measurements": {
+     "chest": [
+      100,
+      106
+     ],
+     "waist": [
+      82,
+      88
+     ],
+     "hip": [
+      108,
+      114
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "slug": "kinfolk-keyhole-dress",
+  "category": "DRESSES",
+  "subcategory": "Dresses",
+  "gender": "women",
+  "fitIntent": "REGULAR",
+  "stretch": "LOW",
+  "chart": [
+   {
+    "label": "S",
+    "measurements": {
+     "chest": [
+      80,
+      90
+     ],
+     "waist": [
+      64,
+      76
+     ],
+     "hip": [
+      88,
+      98
+     ]
+    }
+   },
+   {
+    "label": "M",
+    "measurements": {
+     "chest": [
+      90,
+      100
+     ],
+     "waist": [
+      76,
+      88
+     ],
+     "hip": [
+      98,
+      108
+     ]
+    }
+   },
+   {
+    "label": "L",
+    "measurements": {
+     "chest": [
+      100,
+      112
+     ],
+     "waist": [
+      88,
+      100
+     ],
+     "hip": [
+      108,
+      118
+     ]
+    }
+   },
+   {
+    "label": "XL",
+    "measurements": {
+     "chest": [
+      112,
+      124
+     ],
+     "waist": [
+      100,
+      114
+     ],
+     "hip": [
+      118,
+      130
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "slug": "kinfolk-camisole-dress",
+  "category": "DRESSES",
+  "subcategory": "Dresses",
+  "gender": "women",
+  "fitIntent": "RELAXED",
+  "stretch": "NONE",
+  "chart": [
+   {
+    "label": "S",
+    "measurements": {
+     "chest": [
+      80,
+      90
+     ],
+     "waist": [
+      64,
+      76
+     ],
+     "hip": [
+      88,
+      98
+     ]
+    }
+   },
+   {
+    "label": "M",
+    "measurements": {
+     "chest": [
+      90,
+      100
+     ],
+     "waist": [
+      76,
+      88
+     ],
+     "hip": [
+      98,
+      108
+     ]
+    }
+   },
+   {
+    "label": "L",
+    "measurements": {
+     "chest": [
+      100,
+      112
+     ],
+     "waist": [
+      88,
+      100
+     ],
+     "hip": [
+      108,
+      118
+     ]
+    }
+   },
+   {
+    "label": "XL",
+    "measurements": {
+     "chest": [
+      112,
+      124
+     ],
+     "waist": [
+      100,
+      114
+     ],
+     "hip": [
+      118,
+      130
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "slug": "atelier-nove-flapper-dress",
+  "category": "DRESSES",
+  "subcategory": "Dresses",
+  "gender": "women",
+  "fitIntent": "RELAXED",
+  "stretch": "LOW",
+  "chart": [
+   {
+    "label": "34",
+    "measurements": {
+     "chest": [
+      78,
+      82
+     ],
+     "waist": [
+      60,
+      64
+     ],
+     "hip": [
+      86,
+      90
+     ]
+    }
+   },
+   {
+    "label": "36",
+    "measurements": {
+     "chest": [
+      82,
+      86
+     ],
+     "waist": [
+      64,
+      68
+     ],
+     "hip": [
+      90,
+      94
+     ]
+    }
+   },
+   {
+    "label": "38",
+    "measurements": {
+     "chest": [
+      86,
+      90
+     ],
+     "waist": [
+      68,
+      72
+     ],
+     "hip": [
+      94,
+      98
+     ]
+    }
+   },
+   {
+    "label": "40",
+    "measurements": {
+     "chest": [
+      90,
+      95
+     ],
+     "waist": [
+      72,
+      77
+     ],
+     "hip": [
+      98,
+      103
+     ]
+    }
+   },
+   {
+    "label": "42",
+    "measurements": {
+     "chest": [
+      95,
+      100
+     ],
+     "waist": [
+      77,
+      82
+     ],
+     "hip": [
+      103,
+      108
+     ]
+    }
+   },
+   {
+    "label": "44",
+    "measurements": {
+     "chest": [
+      100,
+      106
+     ],
+     "waist": [
+      82,
+      88
+     ],
+     "hip": [
+      108,
+      114
+     ]
+    }
+   }
+  ]
+ },
+ {
+  "slug": "atelier-nove-womens-suit",
+  "category": "OUTERWEAR",
+  "subcategory": "Suits",
+  "gender": "women",
+  "fitIntent": "REGULAR",
+  "stretch": "LOW",
+  "chart": [
+   {
+    "label": "34",
+    "measurements": {
+     "chest": [
+      80,
+      84
+     ],
+     "waist": [
+      62,
+      66
+     ],
+     "shoulder_width": [
+      35,
+      36
+     ],
+     "arm_length": [
+      54,
+      56
+     ]
+    }
+   },
+   {
+    "label": "36",
+    "measurements": {
+     "chest": [
+      84,
+      88
+     ],
+     "waist": [
+      66,
+      70
+     ],
+     "shoulder_width": [
+      36,
+      37
+     ],
+     "arm_length": [
+      55,
+      57
+     ]
+    }
+   },
+   {
+    "label": "38",
+    "measurements": {
+     "chest": [
+      88,
+      92
+     ],
+     "waist": [
+      70,
+      74
+     ],
+     "shoulder_width": [
+      37,
+      38
+     ],
+     "arm_length": [
+      56,
+      58
+     ]
+    }
+   },
+   {
+    "label": "40",
+    "measurements": {
+     "chest": [
+      92,
+      97
+     ],
+     "waist": [
+      74,
+      79
+     ],
+     "shoulder_width": [
+      38,
+      39.5
+     ],
+     "arm_length": [
+      57,
+      59
+     ]
+    }
+   },
+   {
+    "label": "42",
+    "measurements": {
+     "chest": [
+      97,
+      102
+     ],
+     "waist": [
+      79,
+      84
+     ],
+     "shoulder_width": [
+      39.5,
+      41
+     ],
+     "arm_length": [
+      57,
+      59
+     ]
+    }
+   }
+  ]
+ }
+]

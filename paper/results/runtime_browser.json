@@ -1,0 +1,184 @@
+{
+ "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Claude/18.19841.1 Chrome/156.0.8078.100 Safari/537.36 MSIX",
+ "avatar_ms": 209.4,
+ "helpers_ms": 128.1,
+ "body_vertices": 13718,
+ "helper_vertices": 5440,
+ "garments": [
+  {
+   "slug": "northline-crew-tee",
+   "vertices": 1150,
+   "triangles": 2068,
+   "fit_ms": 0.7,
+   "size_down_ms": 1.5
+  },
+  {
+   "slug": "northline-pique-polo",
+   "vertices": 2574,
+   "triangles": 4106,
+   "fit_ms": 1.1,
+   "size_down_ms": 2.6
+  },
+  {
+   "slug": "kinfolk-fisherman-sweater",
+   "vertices": 2511,
+   "triangles": 4164,
+   "fit_ms": 0.9,
+   "size_down_ms": 2.1
+  },
+  {
+   "slug": "denim-theory-cargo-pant",
+   "vertices": 255,
+   "triangles": 392,
+   "fit_ms": 0.1,
+   "size_down_ms": 0.3
+  },
+  {
+   "slug": "kinfolk-wool-trouser",
+   "vertices": 1593,
+   "triangles": 2674,
+   "fit_ms": 0.5,
+   "size_down_ms": 1.1
+  },
+  {
+   "slug": "denim-theory-denim-short",
+   "vertices": 342,
+   "triangles": 500,
+   "fit_ms": 0.2,
+   "size_down_ms": 0.3
+  },
+  {
+   "slug": "atelier-nove-two-piece-suit",
+   "vertices": 9795,
+   "triangles": 16250,
+   "fit_ms": 3,
+   "size_down_ms": 7.8
+  },
+  {
+   "slug": "atelier-nove-double-breasted-suit",
+   "vertices": 6021,
+   "triangles": 10062,
+   "fit_ms": 1.8,
+   "size_down_ms": 4.6
+  },
+  {
+   "slug": "atelier-nove-dinner-suit",
+   "vertices": 9363,
+   "triangles": 15300,
+   "fit_ms": 2.9,
+   "size_down_ms": 7
+  },
+  {
+   "slug": "northline-everyday-tee",
+   "vertices": 1152,
+   "triangles": 2068,
+   "fit_ms": 0.4,
+   "size_down_ms": 0.9
+  },
+  {
+   "slug": "northline-tucked-tee",
+   "vertices": 1644,
+   "triangles": 2700,
+   "fit_ms": 0.5,
+   "size_down_ms": 1.1
+  },
+  {
+   "slug": "northline-silk-camisole",
+   "vertices": 5096,
+   "triangles": 8232,
+   "fit_ms": 1.8,
+   "size_down_ms": 3.8
+  },
+  {
+   "slug": "northline-keyhole-tank",
+   "vertices": 823,
+   "triangles": 1352,
+   "fit_ms": 0.3,
+   "size_down_ms": 0.6
+  },
+  {
+   "slug": "northline-turtleneck-halter",
+   "vertices": 3504,
+   "triangles": 5504,
+   "fit_ms": 1,
+   "size_down_ms": 2.3
+  },
+  {
+   "slug": "kinfolk-harem-pant",
+   "vertices": 7030,
+   "triangles": 10912,
+   "fit_ms": 2.5,
+   "size_down_ms": 4.8
+  },
+  {
+   "slug": "northline-long-full-skirt",
+   "vertices": 3136,
+   "triangles": 5848,
+   "fit_ms": 1.1,
+   "size_down_ms": 2.6
+  },
+  {
+   "slug": "northline-tiered-midi-skirt",
+   "vertices": 8686,
+   "triangles": 12960,
+   "fit_ms": 2.9,
+   "size_down_ms": 6
+  },
+  {
+   "slug": "northline-tiered-mini-skirt",
+   "vertices": 7443,
+   "triangles": 10656,
+   "fit_ms": 2.4,
+   "size_down_ms": 5.4
+  },
+  {
+   "slug": "atelier-nove-shift-dress",
+   "vertices": 7814,
+   "triangles": 13568,
+   "fit_ms": 2.8,
+   "size_down_ms": 6.5
+  },
+  {
+   "slug": "atelier-nove-halter-dress",
+   "vertices": 2181,
+   "triangles": 3936,
+   "fit_ms": 0.7,
+   "size_down_ms": 1.6
+  },
+  {
+   "slug": "atelier-nove-halter-midi",
+   "vertices": 2841,
+   "triangles": 5184,
+   "fit_ms": 1,
+   "size_down_ms": 2.3
+  },
+  {
+   "slug": "kinfolk-keyhole-dress",
+   "vertices": 9623,
+   "triangles": 17888,
+   "fit_ms": 3.1,
+   "size_down_ms": 7.4
+  },
+  {
+   "slug": "kinfolk-camisole-dress",
+   "vertices": 6467,
+   "triangles": 10792,
+   "fit_ms": 2.2,
+   "size_down_ms": 5
+  },
+  {
+   "slug": "atelier-nove-flapper-dress",
+   "vertices": 6862,
+   "triangles": 12846,
+   "fit_ms": 2.5,
+   "size_down_ms": 5.7
+  },
+  {
+   "slug": "atelier-nove-womens-suit",
+   "vertices": 15758,
+   "triangles": 27938,
+   "fit_ms": 4.9,
+   "size_down_ms": 11.9
+  }
+ ]
+}

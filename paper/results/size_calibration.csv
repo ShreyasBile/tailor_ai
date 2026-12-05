@@ -1,0 +1,7 @@
+setting,conf_lo,conf_hi,n,mean_conf,exact
+silhouette,0.0,0.4,462,0.249,0.3117
+silhouette,0.4,0.55,690,0.464,0.5913
+silhouette+pose,0.0,0.4,42,0.295,0.4524
+silhouette+pose,0.4,0.55,161,0.438,0.5404
+silhouette+pose,0.55,0.7,942,0.662,0.6125
+silhouette+pose,0.7,0.85,7,0.71,0.8571

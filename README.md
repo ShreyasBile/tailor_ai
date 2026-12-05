@@ -61,6 +61,7 @@ cd services/reconstruction && .venv/Scripts/python.exe -m pytest tests/ -q
 | [06 — Infra, Cost & Risk](docs/06-infra-cost-risk.md) | Compute/storage/GPU estimates, **privacy & legal**, risk register |
 | [07 — Body Intelligence MVP](docs/07-body-intelligence-mvp.md) | **The web MVP**: four-photo scan → measurements → Body Profile → Find My Size; accuracy and limitations |
 | [08 — Realistic body, try-on, Gemini](docs/08-realistic-body-tryon-gemini.md) | Anny body fitted to all measurements, 3D try-on fit map, accuracy study, Gemini features, add-outfit page |
+| [Research paper](paper/README.txt) | IEEE-format paper ([PDF](paper/main.pdf), Word, Overleaf zip) with the experiments that produce every number in it |
 
 ## Stack
 

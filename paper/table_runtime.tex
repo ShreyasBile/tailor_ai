@@ -1,0 +1,21 @@
+\begin{table}[t]
+\caption{Latency on the development laptop (Intel CPU, no GPU used): median and 90th percentile.}
+\label{tab:runtime}
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}llrrl@{}}
+\toprule
+Step & Where & Median & P90 & \\
+\midrule
+Four-view scan $\rightarrow$ body profile & server & 16.9 & 18.0 & s \\
+Size recommendation (API) & server & 18.1 & 24.2 & ms \\
+Helper layers for a body (warm) & server & 19.5 & 26.1 & ms \\
+Photo fitting-room preview & server & 492.5 & 1035.1 & ms \\
+Avatar GLB download + parse & browser & 209.4 & -- & ms \\
+Helper layers download & browser & 128.1 & -- & ms \\
+Garment fit, recommended size & browser & 1.1 & 3.0 & ms \\
+Garment fit, one size down & browser & 2.6 & 7.2 & ms \\
+\bottomrule
+\end{tabular}
+\end{table}

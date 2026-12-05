@@ -1,0 +1,19 @@
+\begin{table}[t]
+\caption{Learned helper layers against exact ones on 60 unseen random bodies: median / 95th
+percentile error (mm) by layer and neighbourhood size $K$ ($^\star$\,deployed).}
+\label{tab:helpers}
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}rccc@{}}
+\toprule
+$K$ & Tights (\NhelperTights) & Skirt (\NhelperSkirt) & Other \\
+\midrule
+4 & 4.6 / 11.6 & 20.9 / 76.8 & 2.0 / 32.8 \\
+8 & 2.8 / 9.0 & 13.2 / 42.2 & 1.0 / 17.6 \\
+16 & 2.2 / 7.5 & 10.3 / 31.1 & 0.6 / 12.3 \\
+32$^\star$ & 1.7 / 5.9 & 7.6 / 25.8 & 0.3 / 9.3 \\
+48 & 1.4 / 4.8 & 6.1 / 23.4 & 0.1 / 7.0 \\
+\bottomrule
+\end{tabular}
+\end{table}

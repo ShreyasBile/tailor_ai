@@ -1,0 +1,29 @@
+\begin{table}[t]
+\caption{Measurement error on BodyM test-A (real subjects, tape-measured ground truth), in cm.
+MAE with silhouettes alone and with the 2D joint detector; bias and hit rates for the latter.}
+\label{tab:bodym}
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+ & \multicolumn{1}{c}{Silh.} & \multicolumn{4}{c}{Silhouettes + joints} \\
+\cmidrule(lr){2-2}\cmidrule(l){3-6}
+Measurement & MAE & MAE & Bias & $\le$2\,cm\,\% & $\le$4\,cm\,\% \\
+\midrule
+Chest girth & 16.1 & 5.2 & -0.9 & 33 & 51 \\
+Waist girth & 2.9 & 3.3 & -0.3 & 52 & 70 \\
+Hip girth & 3.1 & 3.3 & +0.6 & 40 & 72 \\
+Thigh girth & 5.5 & 5.9 & -2.2 & 21 & 33 \\
+Calf girth & 1.9 & 1.9 & -1.3 & 53 & 94 \\
+Shoulder breadth & 4.1 & 3.3 & +3.0 & 17 & 70 \\
+Arm length & 2.9 & 3.6 & +3.4 & 22 & 68 \\
+Inseam (leg length) & 2.3 & 2.6 & +0.9 & 48 & 83 \\
+Torso length$^\dagger$ & 9.2 & 9.6 & +9.1 & 5 & 6 \\
+\bottomrule
+\end{tabular}
+
+\smallskip
+\footnotesize $^\dagger$BodyM's shoulder-to-crotch starts from a different shoulder landmark
+than the garment-industry torso length; its error measures the definition gap.
+\end{table}

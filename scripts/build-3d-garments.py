@@ -452,6 +452,7 @@ def main() -> None:
         print(f"  {item['slug']:36s} {out['count']:6d} verts  {colour}  torso={out['covers']['torso']} "
               f"legs={out['covers']['legs']}  skin hidden {out['hidden']}")
     CATALOG.write_text(json.dumps(cat, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    (OUT / "catalog-slugs.json").write_text(json.dumps([{"slug": g["slug"]} for g in cat["garments"]]))
     print(f"{len(cat['garments'])} garments -> {OUT}")
 
 
