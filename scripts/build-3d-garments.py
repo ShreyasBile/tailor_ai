@@ -372,6 +372,9 @@ def convert(item: dict, ext_of_base: np.ndarray, n_body: int, tmpl_ext: np.ndarr
         edge[f[open_face].reshape(-1)] = True
         under &= ~edge
     hide = sorted(hide | set(np.nonzero(under)[0].tolist()))
+    # Nearest body vertex of each garment vertex (topology, so it holds on any
+    # body): sizes move the cloth along its own normal, measured from here.
+    _, near_orig = cKDTree(body).query(garment_pos)
     covers = {
         "torso": bool(((y > 1.15) & (y < 1.35)).mean() > 0.05),
         "legs": bool((y < 0.78).mean() > 0.05),  # below the crotch
@@ -387,6 +390,7 @@ def convert(item: dict, ext_of_base: np.ndarray, n_body: int, tmpl_ext: np.ndarr
         "weights": b64(weights[orig].astype(np.float32).reshape(-1)),
         "offsets": b64(offsets[orig].astype(np.float32).reshape(-1)),
         "orig": b64(orig),
+        "near": b64(near_orig[orig].astype(np.int32)),
         "uv": b64(uvs.reshape(-1)),
         "index": b64(np.array(index, np.uint32)),
         "hide": b64(np.array(hide, np.int32)),

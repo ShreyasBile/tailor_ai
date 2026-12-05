@@ -29,6 +29,8 @@ export interface MhGarment {
   weights: Float32Array;
   offsets: Float32Array;
   orig: Int32Array;
+  /** Nearest body vertex of each garment vertex. */
+  near?: Int32Array;
   uv: Float32Array;
   index: Uint32Array;
   hide: Int32Array;
@@ -62,6 +64,7 @@ export function loadMhGarment(slug: string): Promise<MhGarment | null> {
               weights: new Float32Array(bytes(j.weights)),
               offsets: new Float32Array(bytes(j.offsets)),
               orig: new Int32Array(bytes(j.orig)),
+              near: j.near ? new Int32Array(bytes(j.near)) : undefined,
               uv: new Float32Array(bytes(j.uv)),
               index: new Uint32Array(bytes(j.index)),
               hide: new Int32Array(bytes(j.hide)),
@@ -141,6 +144,8 @@ export interface MhFitInput {
    * height (the other garment's waistband) the cloth must clear it. */
   layer?: number;
   clearBelowY?: number;
+  /** The body's vertex normals (Anny order): sizes are measured from the skin. */
+  bodyNormals?: Float32Array;
 }
 
 export interface MhFitResult {
@@ -198,18 +203,9 @@ export function fitMhGarment(ext: Float32Array, g: MhGarment, fit: MhFitInput): 
     return knots[knots.length - 1]![1];
   };
 
-  // Lowest point of the garment, for moving the hem.
+  // 1. The garment as modelled (the recommended size), on this body.
+  const P0 = new Float32Array(n * 3);
   let minY = Infinity;
-  for (let i = 0; i < n; i++) {
-    let ay = 0;
-    for (let k = 0; k < 3; k++) ay += g.weights[i * 3 + k]! * ext[g.refs[i * 3 + k]! * 3 + 1]!;
-    minY = Math.min(minY, ay + g.offsets[i * 3 + 1]! * sy);
-  }
-  const waistY = fit.y0 + fit.landmarks.waist * fit.H;
-  const bodyMidX = 0;
-  const shoulderHalf = 0.2 * (fit.H / 1.75);
-  const layer = fit.layer ?? 0;
-
   for (let i = 0; i < n; i++) {
     let ax = 0,
       ay = 0,
@@ -221,71 +217,79 @@ export function fitMhGarment(ext: Float32Array, g: MhGarment, fit: MhFitInput): 
       ay += w * ext[r * 3 + 1]!;
       az += w * ext[r * 3 + 2]!;
     }
-    let ox = g.offsets[i * 3]! * sx,
-      oy = g.offsets[i * 3 + 1]! * sy,
-      oz = g.offsets[i * 3 + 2]! * sz;
-    // Size: further from (or nearer to) the body along the offset.
+    A[i * 3] = ax;
+    A[i * 3 + 1] = ay;
+    A[i * 3 + 2] = az;
+    P0[i * 3] = ax + g.offsets[i * 3]! * sx;
+    P0[i * 3 + 1] = ay + g.offsets[i * 3 + 1]! * sy;
+    P0[i * 3 + 2] = az + g.offsets[i * 3 + 2]! * sz;
+    minY = Math.min(minY, P0[i * 3 + 1]!);
+  }
+  // Its outward surface direction. (MakeHuman's offsets can point *into*
+  // the body — cloth tucked under a helper layer — so sizes move the cloth
+  // along its own normal, not along the offset.)
+  const N0 = smoothNormals(P0, g);
+  const bn = fit.bodyNormals;
+  const near = g.near;
+  if (bn && near) {
+    let agree = 0;
+    for (let i = 0; i < n; i += 7) {
+      const b = near[i]!;
+      agree += N0[i * 3]! * bn[b * 3]! + N0[i * 3 + 1]! * bn[b * 3 + 1]! + N0[i * 3 + 2]! * bn[b * 3 + 2]!;
+    }
+    if (agree < 0) for (let i = 0; i < N0.length; i++) N0[i] = -N0[i]!;
+  }
+
+  // 2. The chosen size: nearer to or further from the body by the ease
+  // difference at that height, never into it.
+  const waistY = fit.y0 + fit.landmarks.waist * fit.H;
+  const bodyMidX = 0;
+  const shoulderHalf = 0.2 * (fit.H / 1.75);
+  const layer = fit.layer ?? 0;
+  for (let i = 0; i < n; i++) {
+    const px = P0[i * 3]!,
+      py = P0[i * 3 + 1]!,
+      pz = P0[i * 3 + 2]!;
+    const ax = A[i * 3]!,
+      ay = A[i * 3 + 1]!;
+    // Standoff: signed distance to the skin (nearest body point, its normal).
+    let standoff: number;
+    if (bn && near) {
+      const b = near[i]!;
+      standoff =
+        (px - ext[b * 3]!) * bn[b * 3]! +
+        (py - ext[b * 3 + 1]!) * bn[b * 3 + 1]! +
+        (pz - ext[b * 3 + 2]!) * bn[b * 3 + 2]!;
+    } else {
+      standoff = Math.hypot(px - ax, py - ay, pz - A[i * 3 + 2]!);
+    }
     const onArm = Math.abs(ax - bodyMidX) > shoulderHalf;
-    const len = Math.hypot(ox, oy, oz);
     let d = deltaY(ay) * (onArm ? 0.5 : 1);
     // A smaller size pulls in the cloth that lies on the body; collars,
     // pockets and folds standing off it keep their shape.
-    if (d < 0) d *= Math.min(1, Math.max(0, (0.025 - len) / 0.015));
+    if (d < 0) d *= Math.min(1, Math.max(0, (0.025 - standoff) / 0.015));
     d += layer;
     const floor = fit.clearBelowY !== undefined && ay < fit.clearBelowY ? 0.02 : 0.0025;
-    if (len > 1e-6 && (d !== 0 || len < floor)) {
-      const target = Math.max(floor, len + d);
-      const k = target / len;
-      ox *= k;
-      oy *= k;
-      oz *= k;
-    }
-    let y = ay + oy;
+    // Never pulled through the skin; never pushed out where it already lies
+    // closer than the floor unless the size (or a layer) asks for room.
+    let target = standoff + d;
+    if (d < 0) target = Math.max(target, Math.min(standoff, floor));
+    if (floor === 0.02) target = Math.max(target, floor); // over a waistband: always clear it
+    const shift = target - standoff;
+    let x = px + N0[i * 3]! * shift,
+      y = py + N0[i * 3 + 1]! * shift,
+      z = pz + N0[i * 3 + 2]! * shift;
     // A longer size hangs lower below the waist (a shorter one is trimmed
     // at the hem further down, rather than pushed up into the body).
     if (fit.lengthCm > 0 && y < waistY && minY < waistY) {
       const t = Math.min(1, (waistY - y) / Math.max(0.05, waistY - minY));
       y -= (fit.lengthCm / 100) * t;
     }
-    A[i * 3] = ax;
-    A[i * 3 + 1] = ay;
-    A[i * 3 + 2] = az;
-    P[i * 3] = ax + ox;
+    P[i * 3] = x;
     P[i * 3 + 1] = y;
-    P[i * 3 + 2] = az + oz;
+    P[i * 3 + 2] = z;
   }
-
-  // Smooth normals across UV seams (vertices sharing an original vertex).
-  const maxOrig = g.orig.reduce((m, v) => Math.max(m, v), 0) + 1;
-  const acc = new Float32Array(maxOrig * 3);
-  const pa = new THREE.Vector3(),
-    pb = new THREE.Vector3(),
-    pc = new THREE.Vector3();
-  const e1 = new THREE.Vector3(),
-    e2 = new THREE.Vector3(),
-    fn = new THREE.Vector3();
-  for (let t = 0; t < g.index.length; t += 3) {
-    const i0 = g.index[t]!,
-      i1 = g.index[t + 1]!,
-      i2 = g.index[t + 2]!;
-    pa.fromArray(P, i0 * 3);
-    pb.fromArray(P, i1 * 3);
-    pc.fromArray(P, i2 * 3);
-    fn.crossVectors(e1.subVectors(pb, pa), e2.subVectors(pc, pa));
-    for (const ii of [i0, i1, i2]) {
-      const o = g.orig[ii]!;
-      acc[o * 3] += fn.x;
-      acc[o * 3 + 1] += fn.y;
-      acc[o * 3 + 2] += fn.z;
-    }
-  }
-  const N = new Float32Array(n * 3);
-  for (let i = 0; i < n; i++) {
-    const o = g.orig[i]!;
-    fn.set(acc[o * 3]!, acc[o * 3 + 1]!, acc[o * 3 + 2]!);
-    if (fn.lengthSq() < 1e-16) fn.set(0, 0, 1);
-    fn.normalize().toArray(N, i * 3);
-  }
+  const N = smoothNormals(P, g);
 
   // Fit map: each zone in its verdict's colour, by height on the body.
   const colours = new Float32Array(n * 3);
@@ -392,6 +396,42 @@ function clipBelow(
     }
   }
   return { p: new Float32Array(p), n: new Float32Array(n), uv: new Float32Array(uv), c: new Float32Array(c) };
+}
+
+/** Smooth vertex normals, shared across UV seams (vertices with one original). */
+function smoothNormals(P: Float32Array, g: MhGarment): Float32Array {
+  const n = g.count;
+  const maxOrig = g.orig.reduce((m, v) => Math.max(m, v), 0) + 1;
+  const acc = new Float32Array(maxOrig * 3);
+  const pa = new THREE.Vector3(),
+    pb = new THREE.Vector3(),
+    pc = new THREE.Vector3();
+  const e1 = new THREE.Vector3(),
+    e2 = new THREE.Vector3(),
+    fn = new THREE.Vector3();
+  for (let t = 0; t < g.index.length; t += 3) {
+    const i0 = g.index[t]!,
+      i1 = g.index[t + 1]!,
+      i2 = g.index[t + 2]!;
+    pa.fromArray(P, i0 * 3);
+    pb.fromArray(P, i1 * 3);
+    pc.fromArray(P, i2 * 3);
+    fn.crossVectors(e1.subVectors(pb, pa), e2.subVectors(pc, pa));
+    for (const ii of [i0, i1, i2]) {
+      const o = g.orig[ii]!;
+      acc[o * 3] += fn.x;
+      acc[o * 3 + 1] += fn.y;
+      acc[o * 3 + 2] += fn.z;
+    }
+  }
+  const N = new Float32Array(n * 3);
+  for (let i = 0; i < n; i++) {
+    const o = g.orig[i]!;
+    fn.set(acc[o * 3]!, acc[o * 3 + 1]!, acc[o * 3 + 2]!);
+    if (fn.lengthSq() < 1e-16) fn.set(0, 0, 1);
+    fn.normalize().toArray(N, i * 3);
+  }
+  return N;
 }
 
 /** The body's index buffer with the faces under the garments removed

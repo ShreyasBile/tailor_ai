@@ -52,7 +52,13 @@ function useTexture(url: string | null) {
   return tex;
 }
 
-function clothMaterial(g: MhGarment, map: THREE.Texture | null, fitMap: boolean, faded = false, tint: string | null = null) {
+function clothMaterial(
+  g: MhGarment,
+  map: THREE.Texture | null,
+  fitMap: boolean,
+  faded = false,
+  tint: string | null = null,
+) {
   if (fitMap && !faded)
     return new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.85, side: THREE.DoubleSide });
   return new THREE.MeshPhysicalMaterial({
@@ -106,6 +112,7 @@ export function RealScene(p: RealSceneProps) {
     if (p.spin && group.current) group.current.rotation.y += dt * 0.35;
   });
   const bodyPos = body.getAttribute('position').array as Float32Array;
+  const bodyNormals = body.getAttribute('normal').array as Float32Array;
 
   // MakeHuman's helper layers for this body: exact from the API, or learned.
   const [helpers, setHelpers] = useState<Float32Array | null>(null);
@@ -169,13 +176,14 @@ export function RealScene(p: RealSceneProps) {
             lengthCm,
             landmarks: p.landmarks,
             y0: frame.y0,
+            bodyNormals,
             H: frame.H,
             layer: topOverBottom ? 0.007 : 0,
             // Over the trousers' waistband, the top keeps clear of it.
             clearBelowY: topOverBottom ? frame.y0 + (p.landmarks.waist + 0.02) * frame.H : undefined,
           })
         : null,
-    [ext, garment, p.dims, p.recDims, lengthCm, p.landmarks, frame, topOverBottom],
+    [ext, garment, p.dims, p.recDims, lengthCm, p.landmarks, frame, topOverBottom, bodyNormals],
   );
   const comp = useMemo(
     () =>
@@ -186,13 +194,14 @@ export function RealScene(p: RealSceneProps) {
             lengthCm: 0,
             landmarks: p.landmarks,
             y0: frame.y0,
+            bodyNormals,
             H: frame.H,
             layer: topOverBottom ? 0 : 0.007,
             // The plain tee over trousers or a skirt keeps clear of its waistband.
             clearBelowY: topOverBottom ? undefined : frame.y0 + (p.landmarks.waist + 0.02) * frame.H,
           })
         : null,
-    [ext, companion, p.landmarks, frame, topOverBottom],
+    [ext, companion, p.landmarks, frame, topOverBottom, bodyNormals],
   );
   const ghost = useMemo(
     () =>
@@ -203,10 +212,11 @@ export function RealScene(p: RealSceneProps) {
             lengthCm: 0,
             landmarks: p.landmarks,
             y0: frame.y0,
+            bodyNormals,
             H: frame.H,
           }).geometry
         : null,
-    [ext, garment, p.ghostDims, p.recDims, p.landmarks, frame],
+    [ext, garment, p.ghostDims, p.recDims, p.landmarks, frame, bodyNormals],
   );
 
   // The body with the skin under the cloth removed (no poke-through).
@@ -222,7 +232,10 @@ export function RealScene(p: RealSceneProps) {
 
   const map = useTexture(garment.texture ? `/garments/3d/${garment.texture}` : null);
   const compMap = useTexture(companion?.texture ? `/garments/3d/${companion.texture}` : null);
-  const mat = useMemo(() => clothMaterial(garment, map, p.fitMap, false, p.tint ?? null), [garment, map, p.fitMap, p.tint]);
+  const mat = useMemo(
+    () => clothMaterial(garment, map, p.fitMap, false, p.tint ?? null),
+    [garment, map, p.fitMap, p.tint],
+  );
   const compMat = useMemo(
     () => (companion ? clothMaterial(companion, compMap, p.fitMap, p.fitMap) : null),
     [companion, compMap, p.fitMap],
